@@ -21,7 +21,7 @@ charge in **rupees** — from recent daily meter readings.
 
 ## ✨ Highlights
 
-| | |
+| Highlight | Detail |
 |---|---|
 | 📅 **1,358 complete days** | Daily totals built from 2,075,259 minute readings (Dec 2006 – Nov 2010) |
 | 🔮 **Next-day forecast** | Linear Regression MAE **4.01 kWh** vs **4.30 kWh** for the "tomorrow equals today" baseline |
