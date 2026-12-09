@@ -1,0 +1,23 @@
+# Raw UCI minute file (127 MB) — download it from UCI instead.
+# The compact daily file in data/ is included in the repository.
+data/household_power_consumption.txt
+
+# Python and local environments
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local work, reports and deliverables (not part of the public project)
+.work/
+deliverables/
+*.docx
+*.pptx
+*.pdf
+
+# Logs, caches and secrets
+*.log
+.cache/
+.env
+.env.*
+.streamlit/secrets.toml

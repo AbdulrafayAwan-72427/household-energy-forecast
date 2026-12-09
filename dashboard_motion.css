@@ -1,0 +1,63 @@
+@keyframes dashboard-enter {
+    from { opacity: 0; transform: translateY(7px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.st-key-dashboard_heading {
+    border-bottom: 1px solid #CBDDDC;
+    padding-bottom: 0.75rem;
+}
+
+.st-key-dashboard_heading h1 {
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+}
+
+.st-key-dashboard_heading,
+.st-key-overview_metrics {
+    animation: dashboard-enter 320ms ease-out both;
+}
+
+.st-key-overview_metrics {
+    animation-delay: 45ms;
+}
+
+.st-key-research_results,
+.st-key-research_source_0,
+.st-key-research_source_1 {
+    animation: dashboard-enter 360ms ease-out both;
+}
+
+.st-key-research_source_0,
+.st-key-research_source_1 {
+    background-color: #FFFFFF;
+    border-top: 3px solid #08746B;
+    border-radius: 8px;
+}
+
+.st-key-research_source_1 {
+    border-top-color: #AC592E;
+    animation-delay: 80ms;
+}
+
+.st-key-sidebar_navigation button {
+    justify-content: flex-start;
+    text-align: left;
+    min-height: 2.75rem;
+    padding-inline: 0.8rem;
+    transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.st-key-sidebar_navigation button:hover {
+    transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .st-key-dashboard_heading,
+    .st-key-overview_metrics,
+    .st-key-research_results,
+    .st-key-research_source_0,
+    .st-key-research_source_1 { animation: none; }
+    .st-key-sidebar_navigation button { transition: none; }
+    .st-key-sidebar_navigation button:hover { transform: none; }
+}

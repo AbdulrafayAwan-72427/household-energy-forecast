@@ -1,0 +1,24 @@
+{
+  "dataset": "UCI Individual Household Electric Power Consumption",
+  "uci_url": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+  "generated_by": "scripts/build_daily_data.py",
+  "generated_from": "data/household_power_consumption.txt",
+  "n_rows": 2075259,
+  "n_missing_power": 25979,
+  "max_power_kw": 11.122,
+  "n_duplicates": 0,
+  "n_unreadable": 0,
+  "calendar_days": 1442,
+  "complete_days": 1358,
+  "excluded_days": 84,
+  "columns": {
+    "date": "Calendar day (YYYY-MM-DD)",
+    "total_kwh": "Sum of minute kW/60 for the day; blank if no readings",
+    "minutes": "Minute readings recorded that day",
+    "missing_power": "Minutes with missing Global_active_power",
+    "invalid_power": "Minutes with negative Global_active_power",
+    "is_complete": "True only with 1440 minutes and no missing/invalid power",
+    "evening_kwh": "kWh used from 18:00 to midnight",
+    "evening_minutes": "Evening minute readings recorded (360 for a full evening)"
+  }
+}

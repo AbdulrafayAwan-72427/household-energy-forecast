@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#08746B"
+backgroundColor = "#F4F7F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172C35"
+borderColor = "#D3E0E4"
+baseRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "2.75rem"
+metricValueFontWeight = 700
+
+[theme.sidebar]
+backgroundColor = "#E8F1EF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172C35"
+borderColor = "#B7D0CB"
+
+[client]
+toolbarMode = "minimal"
